@@ -1,0 +1,7 @@
+# Normaliza finais de linha para LF em todos os arquivos de texto
+* text=auto eol=lf
+
+*.md      text eol=lf
+*.drawio  text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf

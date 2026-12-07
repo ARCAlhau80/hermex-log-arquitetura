@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net" agent="Hermex Log - Arquitetura de Solucoes" version="24.7.17">
+  <diagram id="hermex-as-is" name="As Is - Arquitetura Atual">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="titulo" value="Hermex Log — Arquitetura As Is" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="900" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitulo" value="Checkpoint Nível 1 · Carreira de Arquitetura de Soluções · gargalos destacados em vermelho" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="56" width="900" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legenda" value="Legenda:&#10;Azul = atores e aplicação&#10;Verde = banco de dados&#10;Vermelho = gargalo ou risco&#10;&#10;G1 a G6 detalhados na faixa inferior." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;size=14;align=left;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="20" width="280" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actorMotoristas" value="App dos Motoristas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="actorClientes" value="Clientes / Atendimento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="actorOps" value="Operações" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="410" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="actorCD" value="Centro de Distribuição&#10;Conferência com prancheta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="560" width="200" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="monolito" value="Monólito Java Único&#10;rastreamento · rotas · relatórios · atendimento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;fontStyle=1;fontSize=16;arcSize=3;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="130" width="420" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="modRastreamento" value="Módulo Rastreamento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="monolito">
+          <mxGeometry x="20" y="70" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="modRotas" value="Módulo Gestão de Rotas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="monolito">
+          <mxGeometry x="220" y="70" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="modRelatorios" value="Módulo Relatórios&#10;(carga OLAP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="monolito">
+          <mxGeometry x="20" y="170" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="modAtendimento" value="Módulo Atendimento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="monolito">
+          <mxGeometry x="220" y="170" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="apiUnica" value="API REST única · processo e pool de conexões compartilhados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;dashed=1;" vertex="1" parent="monolito">
+          <mxGeometry x="20" y="280" width="380" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="notaMonolito" value="Um único deploy: a falha ou o pico de um módulo afeta todos os outros. Não há documentação das decisões arquiteturais anteriores." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;size=12;align=left;spacing=6;" vertex="1" parent="monolito">
+          <mxGeometry x="20" y="370" width="380" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mysql" value="MySQL Único&#10;OLTP + OLAP no mesmo banco" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="880" y="170" width="260" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="notaMysql" value="Relatórios pesados disputam CPU, IOPS, buffer pool e conexões com as transações do rastreamento." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;size=12;align=left;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="410" width="260" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" value="REST síncrono: enfileira sob carga (G1)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="actorMotoristas" target="monolito">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Consulta de status: leitura defasada (G1 + G5)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="actorClientes" target="monolito">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Relatórios acima de 40s (G2 + G3)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="actorOps" target="monolito">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Conferência manual: até 2h de atraso (G6)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="actorCD" target="monolito">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="OLTP e OLAP concorrendo (G2 + G4)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=3;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="monolito" target="mysql">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="g1" value="G1 — Ingestão síncrona&#10;Eventos do motorista ocupam threads e enfileiram sob carga; o status chega defasado." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;verticalAlign=top;spacing=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="200" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" value="G2 — OLTP e OLAP juntos&#10;Relatórios pesados competem por CPU, IOPS e conexões com as transações." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;verticalAlign=top;spacing=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="256" y="700" width="200" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" value="G3 — Queries pesadas&#10;Sem índice, paginação ou pré-agregação, os relatórios varrem o histórico inteiro." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;verticalAlign=top;spacing=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="472" y="700" width="200" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g4" value="G4 — Monólito sem fronteiras&#10;Um deploy e uma falha para todos os módulos; queda no meio do dia derruba tudo." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;verticalAlign=top;spacing=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="688" y="700" width="200" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g5" value="G5 — Sem observabilidade&#10;Não há medição de fila, lag ou defasagem entre envio, gravação e leitura." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;verticalAlign=top;spacing=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="904" y="700" width="200" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="g6" value="G6 — Conferência manual&#10;Prancheta e caneta no CD geram retrabalho e até 2h de atraso na saída da rota." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;verticalAlign=top;spacing=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="700" width="200" height="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

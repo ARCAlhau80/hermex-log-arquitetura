@@ -1,0 +1,17 @@
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+
+# Backups e temporários do Draw.io
+*.drawio.bkp
+~$*
+
+# Temporários
+*.tmp
+*.log
