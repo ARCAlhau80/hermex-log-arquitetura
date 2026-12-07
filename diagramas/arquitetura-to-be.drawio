@@ -39,30 +39,54 @@
           <mxGeometry x="1120" y="450" width="220" height="80" as="geometry" />
         </mxCell>
 
-        <mxCell id="t1e1" value="Consulta rastreamento" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1clientes" target="t1sistema">
+        <mxCell id="t1e1" value="Consulta rastreamento" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.85;entryY=0;" edge="1" parent="1" source="t1clientes" target="t1sistema">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t1e2" value="Eventos de rastreamento (fila)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.15;" edge="1" parent="1" source="t1motoristas" target="t1sistema">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t1e2" value="Eventos de rastreamento (fila)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1motoristas" target="t1sistema">
+        <mxCell id="t1e3" value="Relatórios e rotas" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.84;" edge="1" parent="1" source="t1ops" target="t1sistema">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t1e3" value="Relatórios e rotas" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1ops" target="t1sistema">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t1e4" value="Consulta de status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" edge="1" parent="1" source="t1atendimento" target="t1sistema">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="640" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t1e4" value="Consulta de status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1atendimento" target="t1sistema">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t1e5" value="Integração de pedidos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0.5;entryY=0;" edge="1" parent="1" source="t1sistema" target="t1ecom">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="355" />
+              <mxPoint x="980" y="95" />
+              <mxPoint x="1230" y="95" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t1e5" value="Integração de pedidos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1sistema" target="t1ecom">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t1e6" value="Notificações" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="t1sistema" target="t1notif">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="410" />
+              <mxPoint x="1040" y="340" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t1e6" value="Notificações" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1sistema" target="t1notif">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="t1e7" value="Dados analíticos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1sistema" target="t1bi">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t1e7" value="Dados analíticos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.7;entryX=0;entryY=0.5;" edge="1" parent="1" source="t1sistema" target="t1bi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="454" />
+              <mxPoint x="1080" y="490" />
+            </Array>
+          </mxGeometry>
         </mxCell>
 
         <mxCell id="t1nota" value="Nível 1 (Contexto): atores, plataforma e sistemas externos. Os componentes internos, a fila e a réplica de leitura estão na página 2." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;size=14;align=left;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="500" y="560" width="400" height="100" as="geometry" />
+          <mxGeometry x="900" y="690" width="460" height="110" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
@@ -82,98 +106,140 @@
         </mxCell>
 
         <mxCell id="app" value="App dos Motoristas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="130" width="180" height="80" as="geometry" />
+          <mxGeometry x="40" y="110" width="180" height="80" as="geometry" />
         </mxCell>
 
         <mxCell id="broker" value="Fila / Broker&#10;(RabbitMQ ou Kafka)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="130" width="220" height="100" as="geometry" />
+          <mxGeometry x="280" y="105" width="200" height="90" as="geometry" />
         </mxCell>
         <mxCell id="dlq" value="Retry com backoff + DLQ&#10;alerta em falha persistente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="260" width="220" height="70" as="geometry" />
+          <mxGeometry x="280" y="235" width="200" height="60" as="geometry" />
         </mxCell>
 
         <mxCell id="container" value="Monólito Modular Java&#10;fronteiras de domínio explícitas · um deploy evolutivo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;fontStyle=1;fontSize=15;arcSize=3;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="560" y="100" width="440" height="560" as="geometry" />
+          <mxGeometry x="560" y="100" width="400" height="490" as="geometry" />
         </mxCell>
-        <mxCell id="apiRastreamento" value="API de Rastreamento&#10;(consulta síncrona)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" vertex="1" parent="container">
-          <mxGeometry x="20" y="70" width="190" height="70" as="geometry" />
+        <mxCell id="consumidor" value="Consumidor de Eventos (idempotente)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="container">
+          <mxGeometry x="20" y="60" width="360" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="consumidor" value="Consumidor de Eventos&#10;(idempotente)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=11;fontStyle=1;" vertex="1" parent="container">
-          <mxGeometry x="230" y="70" width="190" height="70" as="geometry" />
+        <mxCell id="apiRastreamento" value="API de Rastreamento (consulta síncrona)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" vertex="1" parent="container">
+          <mxGeometry x="20" y="120" width="360" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="modRotas" value="Módulo Gestão de Rotas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="container">
-          <mxGeometry x="20" y="170" width="190" height="70" as="geometry" />
+        <mxCell id="modRotas" value="Módulo Gestão de Rotas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="container">
+          <mxGeometry x="20" y="180" width="360" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="modAtendimento" value="Módulo Atendimento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="container">
-          <mxGeometry x="230" y="170" width="190" height="70" as="geometry" />
+        <mxCell id="modAtendimento" value="Módulo Atendimento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="container">
+          <mxGeometry x="20" y="240" width="360" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="modRelatorios" value="Módulo Relatórios&#10;(consulta isolada)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" vertex="1" parent="container">
-          <mxGeometry x="20" y="270" width="190" height="70" as="geometry" />
+        <mxCell id="modRelatorios" value="Módulo Relatórios (consulta isolada)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" vertex="1" parent="container">
+          <mxGeometry x="20" y="300" width="360" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="publicador" value="Publicador de Notificações" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="container">
-          <mxGeometry x="230" y="270" width="190" height="70" as="geometry" />
+        <mxCell id="publicador" value="Publicador de Notificações" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="container">
+          <mxGeometry x="20" y="360" width="360" height="54" as="geometry" />
         </mxCell>
         <mxCell id="notaModulos" value="As fronteiras permitem extrair serviços no futuro sem reescrever tudo. Consultas síncronas ficam restritas ao que exige resposta imediata." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;size=12;align=left;spacing=6;" vertex="1" parent="container">
-          <mxGeometry x="20" y="370" width="400" height="80" as="geometry" />
+          <mxGeometry x="20" y="420" width="360" height="55" as="geometry" />
         </mxCell>
 
         <mxCell id="portal" value="Portal do Cliente e Backoffice&#10;(atendimento)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="360" width="180" height="80" as="geometry" />
+          <mxGeometry x="40" y="220" width="180" height="80" as="geometry" />
         </mxCell>
 
         <mxCell id="confCD" value="Conferência no CD — próxima frente&#10;app com leitura de código de barras substitui a prancheta (baixo custo, ataque ao SLA)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;fontStyle=1;dashed=1;align=left;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="40" y="560" width="400" height="100" as="geometry" />
+          <mxGeometry x="40" y="620" width="300" height="100" as="geometry" />
         </mxCell>
 
         <mxCell id="mysqlTrans" value="MySQL Transacional&#10;(OLTP · fonte da verdade)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=13;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="120" width="250" height="130" as="geometry" />
+          <mxGeometry x="1060" y="120" width="240" height="120" as="geometry" />
         </mxCell>
-        <mxCell id="replica" value="Réplica de Leitura&#10;(OLAP · relatórios e pré-agregação)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=13;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="330" width="250" height="130" as="geometry" />
+        <mxCell id="replica" value="Réplica de Leitura&#10;(OLAP · relatórios)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=13;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="320" width="240" height="120" as="geometry" />
         </mxCell>
         <mxCell id="bi" value="Dashboards e BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="540" width="250" height="80" as="geometry" />
+          <mxGeometry x="1060" y="520" width="240" height="80" as="geometry" />
         </mxCell>
         <mxCell id="provedor" value="Provedor de e-mail e SMS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="680" width="250" height="80" as="geometry" />
+          <mxGeometry x="1060" y="680" width="240" height="80" as="geometry" />
         </mxCell>
 
-        <mxCell id="t2e1" value="publica eventos (assíncrono)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="app" target="broker">
+        <mxCell id="t2e1" value="publica eventos (assíncrono)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="app" target="broker">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t2e2" value="consome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="broker" target="consumidor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="525" y="150" />
+              <mxPoint x="525" y="187" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t2e3" value="falha persistente" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#999999;strokeWidth=1;dashed=1;fontSize=10;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="broker" target="dlq">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t2e2" value="consome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="broker" target="consumidor">
+        <mxCell id="t2e4" value="grava status (idempotente)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="consumidor" target="mysqlTrans">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t2e3" value="falha persistente" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#999999;strokeWidth=1;dashed=1;fontSize=10;fontColor=#666666;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="broker" target="dlq">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e5" value="consulta síncrona" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="portal" target="apiRastreamento">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="315" />
+              <mxPoint x="520" y="315" />
+              <mxPoint x="520" y="247" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t2e4" value="grava status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="consumidor" target="mysqlTrans">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e6" value="leitura e escrita" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.67;" edge="1" parent="1" source="apiRastreamento" target="mysqlTrans">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="247" />
+              <mxPoint x="1005" y="200" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t2e5" value="consulta síncrona" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="portal" target="apiRastreamento">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e7" value="somente leitura" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="modRelatorios" target="replica">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="427" />
+              <mxPoint x="1010" y="380" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t2e6" value="leitura e escrita" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="apiRastreamento" target="mysqlTrans">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e8" value="replicação (monitorar lag)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=10;fontColor=#4d7a3a;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="mysqlTrans" target="replica">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="280" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t2e7" value="consulta analítica (somente leitura)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="modRelatorios" target="replica">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e9" value="dados pré-agregados" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="replica" target="bi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="490" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t2e8" value="replicação assíncrona · monitorar lag" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=10;fontColor=#4d7a3a;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mysqlTrans" target="replica">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e10" value="notificações" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="publicador" target="provedor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="487" />
+              <mxPoint x="1020" y="720" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t2e9" value="dados pré-agregados" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#6c8ebf;strokeWidth=2;fontSize=11;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="replica" target="bi">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="t2e10" value="notificações" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#d79b00;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b46504;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="publicador" target="provedor">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="t2e11" value="eventos de conferência (evolução)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="confCD" target="modRotas">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t2e11" value="eventos de conferência (evolução)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#b85450;strokeWidth=2;dashed=1;fontSize=11;fontColor=#b85450;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="confCD" target="modRotas">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="670" />
+              <mxPoint x="540" y="307" />
+            </Array>
+            <mxPoint x="-70" y="0" as="offset" />
+          </mxGeometry>
         </mxCell>
 
         <mxCell id="t2legenda" value="Legenda:&#10;Sólido azul = fluxo síncrono (resposta imediata)&#10;Tracejado laranja = fluxo assíncrono (fila / eventos)&#10;Tracejado verde = replicação assíncrona (monitorar lag)&#10;Tracejado vermelho = próxima frente: conferência no CD" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;size=14;align=left;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="40" y="760" width="480" height="130" as="geometry" />
+          <mxGeometry x="40" y="760" width="520" height="130" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

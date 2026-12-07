@@ -70,6 +70,20 @@ Traduzir as decisões para a diretoria **sem jargão** e analisar o **fluxo de v
 
 **Como abrir:** use o [draw.io](https://app.diagrams.net/) (web) ou a extensão Draw.io no VS Code. Os arquivos são XML `<mxfile>` válidos com múltiplas páginas no to-be.
 
+### Preview — As Is
+
+![Arquitetura As Is — monólito Java, MySQL único e gargalos G1 a G6](./diagramas/preview/arquitetura-as-is.png)
+
+### Preview — To Be (Contexto — C4 Nível 1)
+
+![Arquitetura To Be — visão de contexto](./diagramas/preview/arquitetura-to-be-contexto.png)
+
+### Preview — To Be (Componentes e Fluxos)
+
+![Arquitetura To Be — componentes, fila assíncrona e réplica de leitura](./diagramas/preview/arquitetura-to-be-componentes.png)
+
+> Os PNGs em [`diagramas/preview/`](./diagramas/preview/) são exportações dos arquivos `.drawio` (escala 2×) para visualização rápida no GitHub.
+
 ---
 
 ## 🗂️ Índice de navegação
@@ -87,7 +101,11 @@ hermex-log-arquitetura/
 │   └── ADR-002-comunicacao-assincrona-rastreamento.md
 ├── diagramas/
 │   ├── arquitetura-as-is.drawio
-│   └── arquitetura-to-be.drawio
+│   ├── arquitetura-to-be.drawio
+│   └── preview/
+│       ├── arquitetura-as-is.png
+│       ├── arquitetura-to-be-contexto.png
+│       └── arquitetura-to-be-componentes.png
 └── divulgacao/
     └── post-linkedin.md                          ← texto pronto para publicação
 ```

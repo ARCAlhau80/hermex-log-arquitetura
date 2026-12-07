@@ -10,6 +10,8 @@
 
 O diagrama completo está em [`../diagramas/arquitetura-as-is.drawio`](../diagramas/arquitetura-as-is.drawio).
 
+![Arquitetura As Is — monólito Java, MySQL único e gargalos G1 a G6](../diagramas/preview/arquitetura-as-is.png)
+
 ### 1.1 Descrição
 
 A Hermex Log opera uma **aplicação monolítica em Java** que concentra quatro responsabilidades no mesmo processo e no mesmo artefato de deploy:
